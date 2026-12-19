@@ -1,0 +1,52 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#87bfe8}canvas{display:block}</style>
+<canvas id=gl width=1920 height=1440></canvas>
+<script>window.__ready=new Promise(r=>window.__resolveReady=r);</script>
+<script type="importmap">{"imports":{"three":"../../../orang-royal/assets/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from '../../../orang-royal/assets/GLTFLoader.js';
+const W=1920,H=1440;
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x87bfe8);
+scene.add(new THREE.HemisphereLight(0xfff6e0,0x6b7a5a,1.6));
+const sun=new THREE.DirectionalLight(0xffe9c4,2.4);sun.position.set(18,26,20);sun.castShadow=true;
+sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=-22;sun.shadow.camera.right=22;sun.shadow.camera.top=22;sun.shadow.camera.bottom=-22;
+scene.add(sun);
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(80,60),new THREE.MeshStandardMaterial({color:0x8fae6b}));
+ground.rotation.x=-Math.PI/2;ground.position.y=-0.02;ground.receiveShadow=true;scene.add(ground);
+
+const MINI='house-01-krem-atap-merah house-02-biru-atap-navy house-03-kuning-atap-coklat house-04-hijau-atap-hijau house-05-pink-atap-ungu house-06-putih-atap-abu house-07-oranye-atap-teal house-08-ungu-atap-pink house-09-merahbata house-10-teal-atap-kuning house-11-abu-atap-hitam house-12-coklat-kayu'.split(' ');
+const SUB='abcdefghijklmnopqrstu'.split('').map(c=>'building-type-'+c);
+const items=[...MINI.map(n=>({n,url:'mini-style/'+n+'.glb',label:n.replace('house-','')+' (mini buatan)'})),
+             ...SUB.map(n=>({n,url:'kenney-suburban/'+n+'.glb',label:n+' (Kenney)'}))];
+const loader=new GLTFLoader();
+await Promise.all(items.map(it=>new Promise(res=>loader.load(it.url,g=>{it.obj=g.scene;res()},undefined,e=>{console.log('fail',it.n);res()}))));
+function labelSprite(text){
+  const cv=document.createElement('canvas');cv.width=512;cv.height=72;const g=cv.getContext('2d');
+  g.fillStyle='rgba(20,30,45,0.78)';g.beginPath();g.roundRect(6,6,500,60,16);g.fill();
+  g.fillStyle='#fff';g.font='bold 30px sans-serif';g.textAlign='center';g.textBaseline='middle';
+  g.fillText(text,256,38);
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:true}));
+  sp.scale.set(2.9,0.41,1);return sp;
+}
+const COLS=6,DX=5.6,DZ=5.2;
+const box=new THREE.Box3(),ctr=new THREE.Vector3(),sz=new THREE.Vector3();
+items.forEach((it,i)=>{
+  if(!it.obj)return;
+  const col=i%COLS,row=Math.floor(i/COLS);
+  const x=(col-(COLS-1)/2)*DX, z=-row*DZ;
+  box.setFromObject(it.obj);box.getCenter(ctr);box.getSize(sz);
+  const s=3.4/Math.max(sz.x,sz.y*1.35,sz.z,0.001); // samakan ukuran semua rumah
+  it.obj.scale.setScalar(s);
+  it.obj.position.set(x-ctr.x*s,-box.min.y*s,z-ctr.z*s);
+  it.obj.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true;}});
+  scene.add(it.obj);
+  const lb=labelSprite(it.label);lb.position.set(x,2.95,z);scene.add(lb);
+});
+const rows=Math.ceil(items.length/COLS);
+const cam=new THREE.PerspectiveCamera(40,W/H,0.1,200);
+cam.position.set(0,15,36);cam.lookAt(0,-0.4,-(rows-1)*DZ/2+0.3);
+renderer.render(scene,cam);
+window.__resolveReady(items.filter(i=>i.obj).length+'/'+items.length);
+</script>

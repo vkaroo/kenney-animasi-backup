@@ -1,0 +1,53 @@
+# Kenney Mini models (CC0)
+
+Sumber resmi tiap paket di kenney.nl (lihat source_url), file GLB diambil dari dataset HuggingFace codepawl/kenney-glb karena kenney.nl memblokir egress VM (403). Lisensi semua CC0-1.0.
+
+- `mini-characters__character-male-a.glb` — mini-characters/character-male-a, 125160 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-characters__character-male-b.glb` — mini-characters/character-male-b, 119776 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-characters__character-male-c.glb` — mini-characters/character-male-c, 131376 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-characters__character-male-d.glb` — mini-characters/character-male-d, 124412 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-characters__character-male-e.glb` — mini-characters/character-male-e, 125808 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-characters__character-male-f.glb` — mini-characters/character-male-f, 125808 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-characters__character-male-g.glb` — mini-characters/character-male-g, 132400 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-characters__character-worker.glb` — mini-characters/character-worker, 132720 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-characters__item-luggage.glb` — mini-characters/item-luggage, 21028 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-characters__item-luggage-upright.glb` — mini-characters/item-luggage-upright, 22808 byte, CC0-1.0, https://kenney.nl/assets/mini-characters
+- `mini-forest__building-structure.glb` — mini-forest/building-structure, 26120 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__building-roof.glb` — mini-forest/building-roof, 27648 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__building-platform.glb` — mini-forest/building-platform, 35024 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__fence.glb` — mini-forest/fence, 26824 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__tree.glb` — mini-forest/tree, 22156 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__tree-high.glb` — mini-forest/tree-high, 25044 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__plant.glb` — mini-forest/plant, 22028 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__flag.glb` — mini-forest/flag, 23076 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__patch-grass.glb` — mini-forest/patch-grass, 23384 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__patch-dirt.glb` — mini-forest/patch-dirt, 20780 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__tent.glb` — mini-forest/tent, 43252 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__stones.glb` — mini-forest/stones, 26268 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-forest__rocks-low.glb` — mini-forest/rocks-low, 34860 byte, CC0-1.0, https://kenney.nl/assets/mini-forest
+- `mini-shop__wall.glb` — mini-shop/wall, 41020 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__wall-window.glb` — mini-shop/wall-window, 51368 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__wall-door-rotate.glb` — mini-shop/wall-door-rotate, 63632 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__wall-corner.glb` — mini-shop/wall-corner, 43440 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__floor.glb` — mini-shop/floor, 38004 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__floor-wood.glb` — mini-shop/floor-wood, 38020 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__column.glb` — mini-shop/column, 44896 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__fence.glb` — mini-shop/fence, 42436 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__display-flowers.glb` — mini-shop/display-flowers, 113280 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__shopping-basket.glb` — mini-shop/shopping-basket, 50896 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-shop__hand-truck.glb` — mini-shop/hand-truck, 50860 byte, CC0-1.0, https://kenney.nl/assets/mini-shop
+- `mini-skate__bench.glb` — mini-skate/bench, 26092 byte, CC0-1.0, https://kenney.nl/assets/mini-skate
+- `mini-skate__floor-concrete.glb` — mini-skate/floor-concrete, 16960 byte, CC0-1.0, https://kenney.nl/assets/mini-skate
+- `mini-skate__vehicle.glb` — mini-skate/vehicle, 59172 byte, CC0-1.0, https://kenney.nl/assets/mini-skate
+- `mini-skate__pallet.glb` — mini-skate/pallet, 23320 byte, CC0-1.0, https://kenney.nl/assets/mini-skate
+- `mini-dungeon__barrel.glb` — mini-dungeon/barrel, 23004 byte, CC0-1.0, https://kenney.nl/assets/mini-dungeon
+- `mini-dungeon__pot.glb` — mini-dungeon/pot, 25352 byte, CC0-1.0, https://kenney.nl/assets/mini-dungeon
+- `mini-dungeon__chair.glb` — mini-dungeon/chair, 26948 byte, CC0-1.0, https://kenney.nl/assets/mini-dungeon
+- `mini-dungeon__table.glb` — mini-dungeon/table, 24416 byte, CC0-1.0, https://kenney.nl/assets/mini-dungeon
+- `mini-dungeon__coin.glb` — mini-dungeon/coin, 26464 byte, CC0-1.0, https://kenney.nl/assets/mini-dungeon
+- `mini-dungeon__chest.glb` — mini-dungeon/chest, 35584 byte, CC0-1.0, https://kenney.nl/assets/mini-dungeon
+- `mini-dungeon__banner.glb` — mini-dungeon/banner, 26268 byte, CC0-1.0, https://kenney.nl/assets/mini-dungeon
+- `mini-arena__tree.glb` — mini-arena/tree, 24408 byte, CC0-1.0, https://kenney.nl/assets/mini-arena
+- `mini-arena__banner.glb` — mini-arena/banner, 25364 byte, CC0-1.0, https://kenney.nl/assets/mini-arena
+- `mini-arena__statue.glb` — mini-arena/statue, 39748 byte, CC0-1.0, https://kenney.nl/assets/mini-arena
+- mini-arcade__wall.glb, mini-arcade__wall-window.glb, mini-arcade__wall-door-rotate.glb, mini-arcade__wall-corner.glb, mini-arcade__floor.glb, mini-arena__wall.glb, mini-dungeon__wall.glb — CC0-1.0, sumber resmi kenney.nl/assets/mini-arcade dll.
