@@ -3,6 +3,16 @@
 Backup skill animasi bergaya Kenney Mini dan stok asetnya untuk
 Animovasi (YouTube) / Animasi Masyarakat (TikTok).
 
+## Lihat hasilnya di YouTube
+
+Penasaran aset ini dipakai buat apa? Mampir ke channel kami:
+
+- ▶️ **Animovasi** — ANIMASI, MOTIVASI & INSPIRASI, yang lahir dari
+  keresahan kehidupan sehari-hari:
+  https://www.youtube.com/@animovasi
+- 🎬 Contoh video: **Orang Royal Sering Tertipu, Kok Hidupnya Enak?**
+  https://youtube.com/shorts/21p4p8ySyvw
+
 - `skill/animasi-kenney/SKILL.md` — skill khusus animasi bergaya Kenney:
   stok aset, aturan adegan, pipeline render, cara menambah aset.
 - `assets/kenney-mini/` — 446+ GLB: karakter Mini, rumah, toko/ruko/gedung,
